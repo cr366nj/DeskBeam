@@ -1,0 +1,1384 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "fd1433f9-dfcf-433f-855f-5a05292699bf")
+	(paper "A4")
+	(title_block
+		(title "DeskBeam - Multifuctional Study Lamp")
+		(date "2026-12-16")
+		(rev "V1.0")
+		(company "New Jersey Institute of Technology")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 16.51 46.355)
+		(end 134.62 85.09)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "45566616-a60e-43f7-a8ca-80bf0ca29c3b")
+	)
+	(rectangle
+		(start 16.51 94.615)
+		(end 134.62 147.32)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "82b55e1f-0806-497e-a231-9613bd3f4c8e")
+	)
+	(text "DeskBeam - MultiFunctional Desk Lamp "
+		(exclude_from_sim no)
+		(at 78.74 17.78 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "6adc9fda-31dd-49ac-b881-4582d6d65562")
+	)
+	(text "Hierarchical Sheets"
+		(exclude_from_sim no)
+		(at 215.9 19.05 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "91fca177-107e-4afd-9234-c5f7baaf270f")
+	)
+	(text "Introduction: "
+		(exclude_from_sim no)
+		(at 29.21 50.8 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "d1a78295-d1fe-463e-b7a4-7396710f0b1f")
+	)
+	(text "Engineers Comments "
+		(exclude_from_sim no)
+		(at 34.29 97.79 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "f4e941f6-8720-4615-bcc7-be1897ad9539")
+	)
+	(text_box "This schematic outlines the custom PCB design for DeskBeam, an ESP32-based smart desk lamp featuring automatic brightness adjustment, motion detection, capacitive touch controls, environmental monitoring, and USB-A/USB-C charging. The design integrates power regulation, sensors, and LED control into a single system."
+		(exclude_from_sim no)
+		(at 19.685 53.34 0)
+		(size 111.125 29.21)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "22c17c67-ec81-410c-ac16-73b0e49d21ec")
+	)
+	(text_box "DRC Exclusions (20): The 20 excluded violations primarily involve intentional electrical discontinuities between the main PCB and detachable sensor daughterboards. \nThese boards will be electrically connected through JST cables after separation, carrying 3.3 V, GND, I²C (SDA/SCL), and sensor control signals. \nAdditional exclusions involve isolated copper-zone connections and ESP32 antenna-related silkscreen clearances. \nThese exclusions were documented to account for the project's panelized PCB design and intended external connections."
+		(exclude_from_sim no)
+		(at 19.05 100.965 0)
+		(size 111.76 43.815)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.651 1.651)
+			)
+			(justify left top)
+		)
+		(uuid "25fdd68e-b824-4c04-8378-e56b098e4d58")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 50.8 60.325 0)
+		(size 0 0)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left top)
+		)
+		(uuid "9f5fdc16-7f8d-4751-bb41-0a65063e8112")
+	)
+	(wire
+		(pts
+			(xy 167.64 99.06) (xy 171.45 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02024b3e-1e44-48d7-9e4a-8371bd7ae32b")
+	)
+	(wire
+		(pts
+			(xy 207.01 48.26) (xy 209.55 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "037df1d8-7dc7-4fe7-b137-f6a8872e2518")
+	)
+	(wire
+		(pts
+			(xy 228.6 34.29) (xy 234.95 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c30110c-a20c-4d3d-8489-edd3e9a07627")
+	)
+	(wire
+		(pts
+			(xy 163.83 48.26) (xy 170.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0edef37f-d1e7-4a2a-a65b-e490cf1eddb2")
+	)
+	(wire
+		(pts
+			(xy 167.64 110.49) (xy 171.45 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ffcd60c-5c77-421d-86c4-2614100328ac")
+	)
+	(wire
+		(pts
+			(xy 167.64 102.87) (xy 171.45 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1375c1c3-5a58-4942-a2de-12470b419036")
+	)
+	(wire
+		(pts
+			(xy 167.64 114.3) (xy 171.45 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "196d8a9e-b7dc-427a-ba05-7864771bfa29")
+	)
+	(wire
+		(pts
+			(xy 267.97 138.43) (xy 270.51 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e2b759c-e4f1-42d4-9c42-e00050a4d5f1")
+	)
+	(wire
+		(pts
+			(xy 167.64 85.09) (xy 171.45 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b13e3f1-6c7c-4188-8bb5-9acbd7d650f3")
+	)
+	(wire
+		(pts
+			(xy 267.97 147.32) (xy 270.51 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3135e9f7-48c5-4130-bbb8-45dfb0ce49fd")
+	)
+	(wire
+		(pts
+			(xy 207.01 63.5) (xy 209.55 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc6b322-0544-473f-809e-156632682933")
+	)
+	(wire
+		(pts
+			(xy 163.83 36.83) (xy 170.18 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4df417ac-5d21-4fb8-a0e3-f96659b9041d")
+	)
+	(wire
+		(pts
+			(xy 203.2 93.98) (xy 205.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55963990-5616-4881-81e6-c2cf487d3ca9")
+	)
+	(wire
+		(pts
+			(xy 207.01 39.37) (xy 234.95 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa16e4d-4790-479d-8ce9-6552b120c9ae")
+	)
+	(wire
+		(pts
+			(xy 203.2 97.79) (xy 205.74 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c12fa1e-dcbb-4aa5-9c4f-51f98c4535e1")
+	)
+	(wire
+		(pts
+			(xy 163.83 52.07) (xy 170.18 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70cd4b74-1d7e-4e01-bada-bc4e685649f2")
+	)
+	(wire
+		(pts
+			(xy 163.83 40.64) (xy 170.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ab61402-9e5c-4e73-a673-363e1f048a73")
+	)
+	(wire
+		(pts
+			(xy 167.64 92.71) (xy 171.45 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc8bada-60d5-434e-ac89-3be5ab0e2d2a")
+	)
+	(wire
+		(pts
+			(xy 203.2 101.6) (xy 205.74 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "917a138f-b6a0-4418-ba77-f334d6c829b6")
+	)
+	(wire
+		(pts
+			(xy 232.41 86.36) (xy 234.95 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b0fa622-b81b-444e-af4c-4b79457dcdcb")
+	)
+	(wire
+		(pts
+			(xy 165.1 144.78) (xy 170.18 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0561e99-3502-4ac8-953e-c182ebbae651")
+	)
+	(wire
+		(pts
+			(xy 163.83 44.45) (xy 170.18 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ae4996-05cd-410d-9c83-127c86c403a6")
+	)
+	(wire
+		(pts
+			(xy 267.97 78.74) (xy 270.51 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3cf10a7-db2c-4b32-8bac-5765dd09954e")
+	)
+	(wire
+		(pts
+			(xy 167.64 106.68) (xy 171.45 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b78ae519-9a64-4503-80d0-9e8c2b077baf")
+	)
+	(wire
+		(pts
+			(xy 207.01 55.88) (xy 209.55 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c44f953c-6098-4507-b04c-07b08ffac2b2")
+	)
+	(wire
+		(pts
+			(xy 232.41 81.28) (xy 234.95 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca1149e4-cfd5-4e19-b01e-9ad67d9b85b6")
+	)
+	(wire
+		(pts
+			(xy 232.41 92.71) (xy 234.95 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7a438c-fd7b-4495-9068-47120b339e13")
+	)
+	(wire
+		(pts
+			(xy 163.83 33.02) (xy 170.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d25c759a-32e3-40f2-91d9-1d1af65e070b")
+	)
+	(wire
+		(pts
+			(xy 207.01 59.69) (xy 209.55 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd7bbec8-3487-41a8-a26e-1fcc20e9567e")
+	)
+	(wire
+		(pts
+			(xy 207.01 52.07) (xy 209.55 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26f34d3-00c3-418a-ada5-885869ffebe4")
+	)
+	(wire
+		(pts
+			(xy 163.83 29.21) (xy 170.18 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb5c4c39-6e61-48ec-8eb6-801ecc5f4f7c")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 171.45 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f9f3fd-d225-445f-bf5e-31d1f52127d1")
+	)
+	(label "+3.3V"
+		(at 270.51 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00503c10-c362-4c50-be18-8617fe90d742")
+	)
+	(label "TFT_LITE2"
+		(at 167.64 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a0d11db-8852-45ce-9710-e5e6810db1e0")
+	)
+	(label "+5V"
+		(at 228.6 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0bb431f5-6cbc-4104-85b7-a990c4b5f337")
+	)
+	(label "TFT_D{slash}C"
+		(at 167.64 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "166fe76d-6a37-47ba-ab06-ce12440ba737")
+	)
+	(label "IO17{slash}CHANGE"
+		(at 205.74 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "193f46e8-4803-4849-9a0e-542d2d5e3db0")
+	)
+	(label "TFT_MOSI"
+		(at 209.55 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d91033c-3d11-43f8-bc49-9356faa13beb")
+	)
+	(label "+5V"
+		(at 165.1 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a06c3c1-943b-4e27-bf73-0aabcddd0d4d")
+	)
+	(label "TFT_LITE2"
+		(at 209.55 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3da823a8-7fb4-4a8d-bc92-960a1fd1ca7e")
+	)
+	(label "IO17{slash}CHANGE"
+		(at 163.83 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "450b92a0-5e56-4f28-b658-bd62cec35022")
+	)
+	(label "I2C_SCL"
+		(at 232.41 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "46aef55c-6516-4b2a-a708-9359c5d722fb")
+	)
+	(label "TFT_CLK"
+		(at 167.64 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "470fd382-bb6c-43ee-a976-bab30f7f8bdf")
+	)
+	(label "IO22{slash}PIR"
+		(at 163.83 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ed5785f-9fc4-42fb-9a2e-e38f7e257cdb")
+	)
+	(label "TFT_MISO"
+		(at 205.74 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58598482-bc54-4ff7-8278-5b73a451386c")
+	)
+	(label "I2C_SDA"
+		(at 163.83 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c008006-f778-4972-a839-e9e75ffa1825")
+	)
+	(label "+3.3V"
+		(at 167.64 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6cdec4db-5633-41b9-a2ac-be1db721493c")
+	)
+	(label "+3.3V"
+		(at 232.41 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6fdb918f-b7b2-426e-afbe-bcc6e0b5c1f1")
+	)
+	(label "TFT_CS2"
+		(at 167.64 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7012ad18-0c9b-4650-b7cc-cc195638970d")
+	)
+	(label "I2C_SDA"
+		(at 232.41 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7964abd6-15b3-45ef-8985-ad8fae10e54b")
+	)
+	(label "IO22{slash}PIR"
+		(at 205.74 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7efd5b40-482d-4da7-83e0-aa7dac10229a")
+	)
+	(label "TFT_MOSI"
+		(at 167.64 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "878bdf9d-12a7-47f5-849b-1c5feb5f8bb9")
+	)
+	(label "I2C_SDA"
+		(at 167.64 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "961476da-637c-4d7a-8544-9d21e322dbdd")
+	)
+	(label "I35{slash}RTC_INT"
+		(at 163.83 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9dd623f7-62bc-4e80-8cc9-28868fdddbc2")
+	)
+	(label "+3.3V"
+		(at 163.83 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8c84c9a-7fe6-479a-a072-1209784f9458")
+	)
+	(label "TFT_CS2"
+		(at 209.55 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b75488de-59d1-4cd5-8acc-b869342bce91")
+	)
+	(label "+5V"
+		(at 270.51 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1ab6a90-b9f1-421b-bf75-aa66bca1fbf2")
+	)
+	(label "TFT_CLK"
+		(at 209.55 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca0188e9-cd8c-48c8-9b7b-98beae94b4b6")
+	)
+	(label "TFT_MISO"
+		(at 163.83 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dcfb3b47-bd9c-47d8-8004-644acb0105a5")
+	)
+	(label "I35{slash}RTC_INT"
+		(at 270.51 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e573d2f0-10fa-4285-9316-1aac29f87652")
+	)
+	(label "I2C_SCL"
+		(at 167.64 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb6ccbb4-36c0-4739-9c02-be184cdf2ece")
+	)
+	(label "I2C_SCL"
+		(at 163.83 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fbfcec58-7602-4f6b-bc90-3257692a609e")
+	)
+	(label "TFT_D{slash}C"
+		(at 209.55 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcb6c53f-17e6-4ffd-8deb-d8ed432aaa84")
+	)
+	(sheet
+		(at 170.18 26.67)
+		(size 36.83 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "302f999b-b88d-4685-b197-b0f428c72b56")
+		(property "Sheetname" "ESP32"
+			(at 170.18 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 170.18 71.0696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 170.18 33.02 180)
+			(uuid "8b98a178-ecaf-4623-8595-cfd9f34aebe3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I35{slash}RTC_INT" input
+			(at 170.18 40.64 180)
+			(uuid "98578527-0048-4777-ae4d-88170dc616a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 170.18 36.83 180)
+			(uuid "29fa2aea-4423-4649-ac76-88404fb80f7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO21{slash}LED_DRIVE" output
+			(at 207.01 39.37 0)
+			(uuid "05b3250d-90e1-4640-a7ff-fd4d1b8fe84d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IO22{slash}PIR" input
+			(at 170.18 44.45 180)
+			(uuid "0d9d2218-83bd-4c7c-8071-ef35da233b95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 170.18 29.21 180)
+			(uuid "0dd365ca-3fa0-4e5b-afce-155b60457581")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_MISO" input
+			(at 170.18 52.07 180)
+			(uuid "f2b342f9-5b8f-45b0-9f08-95f45a613399")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO17{slash}CHANGE" input
+			(at 170.18 48.26 180)
+			(uuid "6794c61b-9277-4f9a-b5aa-76565407f55b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_CLK" output
+			(at 207.01 63.5 0)
+			(uuid "4a8f0bdb-6133-49e6-a71b-042f13d6cbca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_CS2" output
+			(at 207.01 59.69 0)
+			(uuid "25bf46ee-e145-4c08-8295-f9b49044fecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_D{slash}C" output
+			(at 207.01 55.88 0)
+			(uuid "b09cfe59-15e2-423c-8fb7-6c11780fab11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_MOSI" output
+			(at 207.01 48.26 0)
+			(uuid "d3c44a9c-a07b-4d4b-bbb6-c3e321693c84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_LITE2" output
+			(at 207.01 52.07 0)
+			(uuid "368f4066-1fe8-4572-8067-51f31603b3b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 234.95 29.21)
+		(size 31.75 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "53b786c9-2c3f-4a75-b676-fe11320a972e")
+		(property "Sheetname" "LED Driver"
+			(at 234.95 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LED Driver.kicad_sch"
+			(at 234.95 56.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IO21{slash}LED_DRIVE" input
+			(at 234.95 39.37 180)
+			(uuid "346ead1f-c033-47ff-aaa5-5032f26454d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V" input
+			(at 234.95 34.29 180)
+			(uuid "23482bc3-da5b-4070-af38-e9bf448f57f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 78.74)
+		(size 31.75 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "69cc8db6-4473-4997-846b-5c2cd67f73fa")
+		(property "Sheetname" "User Interface"
+			(at 171.45 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "User Interface.kicad_sch"
+			(at 171.45 121.8696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 171.45 88.9 180)
+			(uuid "07046ac2-fb22-4d11-b529-45bc05267555")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 171.45 92.71 180)
+			(uuid "fa016d13-888f-4088-af6f-4e7d100a952f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO22{slash}PIR" output
+			(at 203.2 93.98 0)
+			(uuid "fa96c3fe-4d2d-4399-b854-07c6701c8215")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" output
+			(at 171.45 85.09 180)
+			(uuid "a12ebdde-8c3e-4e33-b3eb-598c0ad5b517")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO17{slash}CHANGE" output
+			(at 203.2 101.6 0)
+			(uuid "0310f995-389e-481b-872f-a03f0b1e610c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_LITE2" input
+			(at 171.45 102.87 180)
+			(uuid "021e0764-0a21-4f78-84ad-940d381fc992")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_MISO" output
+			(at 203.2 97.79 0)
+			(uuid "4a697ce1-d367-420b-80f1-56ac20a70e88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_MOSI" input
+			(at 171.45 99.06 180)
+			(uuid "9558e29b-dd8b-4167-b44a-3d5084eae57a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_D{slash}C" input
+			(at 171.45 110.49 180)
+			(uuid "4be94f78-6bdb-4a4c-b590-7412d0f11f84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_CS2" input
+			(at 171.45 114.3 180)
+			(uuid "c2b2d181-d379-4869-a0dd-30f0e95fe87b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_CLK" input
+			(at 171.45 106.68 180)
+			(uuid "32cafb3d-827b-474a-b6e3-d42860d59c71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 234.95 76.2)
+		(size 33.02 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "785d207d-db37-4df1-9584-22c22649f241")
+		(property "Sheetname" "I2C Sensors"
+			(at 234.95 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "I2C Sensors.kicad_sch"
+			(at 234.95 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I35{slash}RTC_INT" output
+			(at 267.97 78.74 0)
+			(uuid "3df0aab0-9431-4645-b753-6052a2bc73bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 234.95 86.36 180)
+			(uuid "a9c1a38a-c4df-487a-89ad-668a5203526d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 234.95 92.71 180)
+			(uuid "58a177fa-9974-4442-bc6c-5ec99e5a6003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 234.95 81.28 180)
+			(uuid "0ab9f898-711f-4ce0-9d81-3b3c53ff2cd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 130.81)
+		(size 33.02 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a4b45ddd-cb0d-4d59-9e19-a923996988c1")
+		(property "Sheetname" "USB Charging"
+			(at 170.18 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB Charging.kicad_sch"
+			(at 170.18 159.9696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 170.18 144.78 180)
+			(uuid "e2263dfb-5117-4ae9-a8e1-00d9afefa14f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 236.22 130.81)
+		(size 31.75 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3462fc9-09ff-4299-a663-2294d6f8d810")
+		(property "Sheetname" "Power Regulation"
+			(at 236.22 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power Regulation.kicad_sch"
+			(at 236.22 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" output
+			(at 267.97 147.32 0)
+			(uuid "63d023d6-a2c6-4080-96e8-f7197bc139cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V" output
+			(at 267.97 138.43 0)
+			(uuid "1ca4400b-3c55-4ebc-ac72-a4b97b98622e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ECET_230_DeskBeam_Engineering"
+				(path "/fd1433f9-dfcf-433f-855f-5a05292699bf"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "VEML7700-TR") (type "KiCad") (uri "C:/Users/carpi/OneDrive/Documents/School/NJIT/VEML7700-TR/VEML7700-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "SHT40-AD1B-R2") (type "KiCad") (uri "${KIPRJMOD}/SHT40-AD1B-R2.kicad_sym") (options "") (descr ""))
+	(lib (name "EKMC1603112") (type "KiCad") (uri "C:/Users/carpi/OneDrive/Documents/School/NJIT/Past Classes/Fall 2026/ECET 230/Labs/Extra FootprintsSymbols/EKMC1603112.kicad_sym") (options "") (descr ""))
+)
